@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!--
+Roll number: 123456
+Lab: Node JS
+Experiment: 1
+Saved on: 31 Dec 2026, 2:38 pm
+-->
+
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" type="text/css" href="signup_style.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <link rel="stylesheet"
+          href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
+</head>
+<body>
+    <div class="login-page">
+        <div class="form">
+            <form class="signup-form">
+                <lottie-player
+                    src="https://assets4.lottiefiles.com/datafiles/XRVoUu3IX4sGWtiC3MPpFnJvZNq7lVWDCa8LSqgS/profile.json"
+                    background="transparent"
+                    speed="1"
+                    loop
+                    autoplay>
+                </lottie-player>
+                <input
+                    type="text"
+                    name="fullname"
+                    placeholder="Full Name"
+                    required>
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                    required>
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Pick a Username"
+                    required>
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Set a Password"
+                        required>
+                    <i
+                        class="fas fa-eye"
+                        onclick="show()"
+                        style="cursor: pointer;">
+                    </i>
+                </div>
+                <button type="submit">
+                    SIGN UP
+                </button>
+            </form>
+        </div>
+    </div>
+    <script>
+        function show() {
+            const password = document.getElementById("password");
+            if (password.type === "password") {
+                password.type = "text";
+            } else {
+                password.type = "password";
+            }
+        }
+    </script>
+</body>
+</html>
